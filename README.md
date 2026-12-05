@@ -16,15 +16,15 @@ wakatime.com/@niveshbirangal
 <!--START_SECTION:waka-->
 
 ```txt
-From: 27 January 2023 - To: 30 October 2026
+From: 27 January 2023 - To: 04 December 2026
 
-Total Time: 3,276 hrs 28 mins
+Total Time: 3,314 hrs 8 mins
 
-JavaScript       1,655 hrs 50 mins     >>>>>>>>>>>>>------------   50.54 %
-TypeScript       656 hrs 6 mins        >>>>>--------------------   20.02 %
-C++              314 hrs 56 mins       >>-----------------------   09.61 %
-C                302 hrs 33 mins       >>-----------------------   09.23 %
-Lua              96 hrs 39 mins        >------------------------   02.95 %
+JavaScript       1,666 hrs 35 mins     >>>>>>>>>>>>>------------   50.29 %
+TypeScript       656 hrs 6 mins        >>>>>--------------------   19.80 %
+C                319 hrs 42 mins       >>-----------------------   09.65 %
+C++              318 hrs 3 mins        >>-----------------------   09.60 %
+Lua              96 hrs 45 mins        >------------------------   02.92 %
 ```
 
 <!--END_SECTION:waka-->

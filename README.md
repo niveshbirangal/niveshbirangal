@@ -16,7 +16,7 @@ wakatime.com/@niveshbirangal
 <!--START_SECTION:waka-->
 
 ```txt
-From: 27 January 2023 - To: 05 December 2026
+From: 27 January 2023 - To: 06 December 2026
 
 Total Time: 3,314 hrs 11 mins
 
